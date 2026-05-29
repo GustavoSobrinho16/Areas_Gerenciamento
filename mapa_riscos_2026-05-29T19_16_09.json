@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1780078857268,
+    "name": "1 🦷 Falta de açúcar no escritório",
+    "prob": 2,
+    "impact": 1,
+    "response": "a pessoa que usar por ultimo avisar quando acabar para poder repor"
+  },
+  {
+    "id": 1780078984675,
+    "name": "🌩️ Tempestade danifica roteador de internet",
+    "prob": 4,
+    "impact": 5,
+    "response": "gerador de energia reserva, sistema de backup por satélite"
+  },
+  {
+    "id": 1780079057011,
+    "name": "👨‍💼 Gerente de projetos sai da empresa",
+    "prob": 2,
+    "impact": 4,
+    "response": "ter um subcargo com papel parecido para que haja uma reposição rápida"
+  },
+  {
+    "id": 1780079155379,
+    "name": "� Cliente reduz orçamento em 30% no meio do projeto",
+    "prob": 4,
+    "impact": 3,
+    "response": "usar meios para haver um acordo, se não for possível, adaptar o projeto ao valor do cliente"
+  },
+  {
+    "id": 1780079307859,
+    "name": "� Bug crítico em produção no fim de semana",
+    "prob": 2,
+    "impact": 5,
+    "response": "ter sistema de backup para voltar para a versão anterior e uma equipe de QA (Análise de qualidade) para cuidar de bugs como esse"
+  },
+  {
+    "id": 1780079444100,
+    "name": "6 🏢 Fornecedor atrasa servidor em 2 semanas",
+    "prob": 3,
+    "impact": 3,
+    "response": "Fazer reunião com o fornecedor e exigir um prazo"
+  },
+  {
+    "id": 1780081762226,
+    "name": "🧠 Desenvolvedor júnior erra (retrabalho 3 dias",
+    "prob": 4,
+    "impact": 2,
+    "response": "colocar um dev mais experiente como par para orienta-lo"
+  },
+  {
+    "id": 1780081819284,
+    "name": "️ Nova lei exige adaptações simples",
+    "prob": 5,
+    "impact": 1,
+    "response": "Colocar uma equipe menor dedicada aos novos ajustes"
+  },
+  {
+    "id": 1780081917552,
+    "name": "🏭 Incêndio destrói data center principal",
+    "prob": 1,
+    "impact": 5,
+    "response": "COlocar detectores de fumaça no data center"
+  },
+  {
+    "id": 1780082040595,
+    "name": "� Concorrente lança produto similar grátis",
+    "prob": 4,
+    "impact": 4,
+    "response": "Aumentar qualidade dos serviços e adicionar novas funções, usar marketing já investido para rivalizar com a concorrência"
+  }
+]
