@@ -1,0 +1,147 @@
+{
+  "integracao": {
+    "tap": "Projeto: Sistema de agenda pessoal\nPatrocinador: Cristiano\nObjetivo: Ajudar o usuario a organizar sua rotina"
+  },
+  "escopo": {
+    "entregas": [
+      "Adicionar tarefas",
+      "Dashboard de métricas",
+      "Adicionar função de prazos"
+    ],
+    "atividades": [
+      "Levantamento de requisitos",
+      "Design de interface",
+      "Sistema de notificação cronometrado"
+    ]
+  },
+  "tempo": {
+    "cronograma": [
+      {
+        "atividade": "Definir escopo",
+        "responsavel": "Gustavo Sobrinho",
+        "validacao": "Aprovado pelo gestor",
+        "dataEntrega": "2026-06-04"
+      },
+      {
+        "atividade": "Desenvolvimento front-end",
+        "responsavel": "Icaro",
+        "validacao": "Testes unitários",
+        "dataEntrega": "2026-06-03"
+      }
+    ]
+  },
+  "partes": {
+    "stakeholders": [
+      {
+        "nome": "Guto (Gerente de academia)",
+        "estrategia": "Reuniões quinzenais"
+      },
+      {
+        "nome": "Estudantes, Público fitness",
+        "estrategia": "Workshops de co-criação"
+      }
+    ]
+  },
+  "rh": {
+    "equipe": [
+      {
+        "papel": "Product Owner",
+        "responsavel": "Gustavo Sobrinho",
+        "habilidades": "Visão de negócio"
+      },
+      {
+        "papel": "Dev Front-end",
+        "responsavel": "Icaro",
+        "habilidades": "HTML/CSS/JS"
+      }
+    ]
+  },
+  "comunicacao": {
+    "planoComunicacao": [
+      {
+        "canal": "WhatsApp",
+        "frequencia": "Diário",
+        "responsavel": "Todos"
+      },
+      {
+        "canal": "E-mail semanal",
+        "frequencia": "Sexta-feira",
+        "responsavel": "PMO"
+      }
+    ]
+  },
+  "custos": {
+    "orcamentos": [
+      {
+        "atividade": "Pesquisa UX",
+        "equipe": 1200,
+        "materiais": 200,
+        "equipamentos": 300
+      },
+      {
+        "atividade": "Desenvolvimento",
+        "equipe": 5000,
+        "materiais": 20,
+        "equipamentos": 1800
+      }
+    ]
+  },
+  "aquisicoes": {
+    "contratos": [
+      {
+        "fornecedor": "Cloud Solutions",
+        "objeto": "Hospedagem",
+        "status": "Em negociação"
+      },
+      {
+        "fornecedor": "Smart Fit",
+        "objeto": "Marketing",
+        "status": "Planejamento"
+      },
+      {
+        "fornecedor": "UFJF",
+        "objeto": "Marketing",
+        "status": "Planejamento"
+      }
+    ]
+  },
+  "riscos": {
+    "riscosLista": [
+      {
+        "descricao": "Atraso na aprovação",
+        "impacto": "Negativo",
+        "planoResposta": "Acionar plano de contingência"
+      },
+      {
+        "descricao": "Adoção de nova tecnologia acelera entrega",
+        "impacto": "Positivo",
+        "planoResposta": "Capacitar equipe"
+      },
+      {
+        "descricao": "Desordem com os usuarios ",
+        "impacto": "Negativo",
+        "planoResposta": "Limitar aplicativo para apenas o proposto"
+      }
+    ]
+  },
+  "qualidade": {
+    "criterios": [
+      {
+        "metrica": "Cobertura de testes > 80%",
+        "aceitacao": "Todos os PRs aprovados"
+      },
+      {
+        "metrica": "Tempo de resposta < 2s",
+        "aceitacao": "Auditoria de performance"
+      },
+      {
+        "metrica": "Quantidade maxima de atividades ",
+        "aceitacao": "Sem travamentos"
+      },
+      {
+        "metrica": "Segurança / Privacidade ",
+        "aceitacao": "Sistema de codificação confiavel"
+      }
+    ]
+  }
+}
